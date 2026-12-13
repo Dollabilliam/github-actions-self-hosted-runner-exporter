@@ -1,4 +1,6 @@
-FROM golang:1.27.3-alpine3.23@sha256:754d5200fc3edae76d3b6598a9a3fac7e74981ee6a5413ab955025f185753ef2 AS build
+FROM golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868 AS build
+
+ENV GOTOOLCHAIN=local
 
 WORKDIR /src
 COPY go.mod go.sum* ./
